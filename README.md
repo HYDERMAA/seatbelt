@@ -482,6 +482,11 @@ tools/                        build, check and README drawing scripts for mainta
 
 </details>
 
+
+## Want it to run on its own?
+
+Seatbelt is free and stays free. If you want the checks to happen automatically, the [Seatbelt Ship-Safe Kit](https://payhip.com/b/BAgkr) adds a git pre-commit hook, a GitHub Action, a Claude Code guard and a baseline for older projects, plus a team policy and a client handover template. It is built on this scanner and runs entirely on your own computer.
+
 <br>
 
 <a href="#top">
