@@ -17,6 +17,12 @@
 
 <p align="center">You do not need to know what git, an API key or a database rule is. <b>Seatbelt does.</b></p>
 
+<p align="center">
+The skill is free and stays free.<br>
+<a href="https://payhip.com/u17935763644231120761275"><b>Book a Fix-Up</b></a> (£49): we run Seatbelt on one AI-built app, send a short report, and fix the three highest-priority issues. Turnaround is 48 hours. Full refund if nothing needs fixing.<br>
+The <a href="https://payhip.com/b/BAgkr">Seatbelt Ship-Safe Kit</a> (£24) adds a git hook, a GitHub Action and a Claude Code guard so the same checks run on every commit.
+</p>
+
 <br>
 
 <picture>
